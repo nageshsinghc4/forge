@@ -1,4 +1,4 @@
-# Forge — Adaptive AI Learning System
+# Forge — Multi Agent AI Learning System
 
 An AI-powered personalised learning system orchestrated by eight specialised agents, with SM-2 spaced repetition driving long-term knowledge retention.
 
