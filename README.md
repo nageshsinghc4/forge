@@ -3,7 +3,9 @@
 An AI-powered personalised learning system orchestrated by eight specialised agents, with SM-2 spaced repetition driving long-term knowledge retention.
 
 Blog link: [Intelligent Machines](https://github.com/nageshsinghc4/forge)
+
 Demo: [Youtube](https://youtu.be/2UI-B16Ds1c)
+
 **Stack:** Python 3.13 · LangGraph · LangChain · Azure OpenAI · Panel · SQLite · Tavily MCP · SM-2
 
 ---
